@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "158016502619",
+    "project_id": "deteksi-kakao-2024",
+    "storage_bucket": "deteksi-kakao-2024.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:158016502619:android:8a8d388d16c11e6c48b87e",
+        "android_client_info": {
+          "package_name": "com.example.kakao_vision_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCToLnp_QOg3m4BYIrU5IZX2YU2xdm6bMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

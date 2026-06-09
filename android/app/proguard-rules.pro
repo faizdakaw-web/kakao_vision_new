@@ -1,0 +1,5 @@
+-dontwarn java.beans.**
+-keep class java.beans.** { *; }
+-keep class com.google.firebase.** { *; }
+-keep class org.yaml.snakeyaml.** { *; }
+-dontwarn org.yaml.snakeyaml.**
